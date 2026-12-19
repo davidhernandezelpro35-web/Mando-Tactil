@@ -1,0 +1,5 @@
+// Proyecto raíz: solo declara la versión del plugin de Android.
+// AGP 8.3.2 necesita Gradle 8.4 o superior y JDK 17.
+plugins {
+    id 'com.android.application' version '8.3.2' apply false
+}
